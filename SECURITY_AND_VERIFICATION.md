@@ -4,8 +4,8 @@ Always verify downloaded installers against the official hashes below before ins
 
 ## Latest Verified Release
 
-- **Version:** `v1.0.8`
-- **Release Date:** 2026-12-28 20:02 UTC
+- **Version:** `v1.0.9`
+- **Release Date:** 2026-12-28 20:42 UTC
 - **Package ID:** `com.omarvio.agenticai`
 - **Official Release Repository:** `omarvio-admin/OMARVIO-Agentic-AI`
 - **Official Live Web App:** https://omarvio-agentic-ai.pages.dev
@@ -15,11 +15,11 @@ Always verify downloaded installers against the official hashes below before ins
 ## Official Binary SHA-256 Checksums
 
 ```text
-a3fe613c286f9cb2605e9c041d72f2a29adc175e2087bcba1e379cba6a94c52e  omarvio-agentic-ai.apk
+048d728a7961ba7a71b29d22110e70424ee48b4cb745c4f2bb9ad6f6180a57f5  omarvio-agentic-ai.apk
 31e9f25d8f6169cd27cf443facf36232f95a47dd890b007adcda375cacc1b098  omarvio-agentic-ai-linux.AppImage
-fd5db84fc9454a66c78f2738e0241abeb6303ee027e7f537f756c46f994c5498  omarvio-agentic-ai-linux.deb
-0fc68800f7c6023940f203a1d2efd34edd386595f699fc202e01b32f265727d4  omarvio-agentic-ai-pwa.zip
-2c5a985254baf08853e52122d2c7bf21911923df7569c1aa6b851c443ff8970b *omarvio-agentic-ai-setup.exe
+f960b9c2c57f03a374de075d6b51384af7499921b4c581ca8872f3a0bdf5b4a8  omarvio-agentic-ai-linux.deb
+fb67a1dab251262e63e79e7d348f8e5a323b4b88d1ea13f7c560cc0a3db42d72  omarvio-agentic-ai-pwa.zip
+f6d677868238aa897273a71def66b304766fe4eda52ca274697a13985e73c1c9 *omarvio-agentic-ai-setup.exe
 ```
 
 ## How to Verify Your Download
