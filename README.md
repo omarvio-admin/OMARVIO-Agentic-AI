@@ -33,4 +33,4 @@
 
 - **Official Website:** [https://omarvio-agentic-ai.pages.dev](https://omarvio-agentic-ai.pages.dev)
 - **Official Releases:** [https://github.com/omarvio-admin/OMARVIO-Agentic-AI/releases/latest](https://github.com/omarvio-admin/OMARVIO-Agentic-AI/releases/latest)
-- **Support / Security Report:** `faruk50994@gmail.com`
+- **Support / Security Report:** `omarvio@cc.cc
